@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VICTORION – oficiálne kontaktné údaje. Webová stránka je vo vývoji.">
+  <meta name="theme-color" content="#111b29">
+  <title>VICTORION | Web pripravujeme</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #111b29;
+      --foreground: #f3f1ec;
+      --muted: #bec5cc;
+      --accent: #c3ad82;
+      --rule: rgba(215, 223, 231, .17);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      flex: 1;
+      min-height: 410px;
+      display: grid;
+      place-items: center;
+      padding: 82px 24px;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 30%, #243445 0%, #14202e 44%, #111b29 78%);
+    }
+    main::after {
+      content: "";
+      position: absolute;
+      inset: 20px;
+      border: 1px solid rgba(208, 221, 233, .055);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .hero {
+      max-width: 860px;
+      width: 100%;
+      padding-block: 36px;
+      text-align: center;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.4rem, 8.6vw, 6.8rem);
+      font-weight: 400;
+      line-height: 1.05;
+      letter-spacing: .12em;
+      margin: 0;
+      padding-left: .12em;
+      color: var(--foreground);
+    }
+    .line {
+      width: 56px;
+      height: 1px;
+      margin: 30px auto 23px;
+      background: var(--accent);
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: clamp(.98rem, 2vw, 1.12rem);
+      font-weight: 400;
+      letter-spacing: .055em;
+      line-height: 1.6;
+      margin: 0;
+    }
+    footer {
+      border-top: 1px solid var(--rule);
+      background: #101923;
+      padding: 32px clamp(24px, 6vw, 96px);
+    }
+    .footer-inner {
+      max-width: 1180px;
+      margin-inline: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 30px 60px;
+    }
+    .legal, .contact { min-width: 0; }
+    .legal strong {
+      display: block;
+      font-size: .99rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #ecece8;
+    }
+    .detail {
+      display: block;
+      color: var(--muted);
+      font-size: .87rem;
+      line-height: 1.65;
+      font-style: normal;
+    }
+    .contact { text-align: right; }
+    .contact a {
+      display: block;
+      color: #ecece8;
+      font-size: .95rem;
+      text-decoration: none;
+      line-height: 1.85;
+      white-space: nowrap;
+    }
+    .contact a:hover, .contact a:focus-visible {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: .22em;
+    }
+    @media (max-width: 620px) {
+      main { min-height: 330px; padding: 70px 20px; }
+      main::after { inset: 12px; }
+      h1 { font-size: clamp(2.1rem, 9.2vw, 3.8rem); letter-spacing: .08em; padding-left: .08em; }
+      .line { margin-block: 23px 18px; }
+      .hero p { letter-spacing: .02em; }
+      footer { padding-block: 27px; }
+      .footer-inner { flex-direction: column; gap: 20px; }
+      .contact { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <h1>VICTORION</h1>
+      <div class="line" aria-hidden="true"></div>
+      <p>Našu webovú stránku pre vás pripravujeme.</p>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div class="legal">
+        <strong>František Bošanský - VICTORION</strong>
+        <address class="detail">Tomášikova 12573/50E, 831 04 Bratislava-Nové Mesto, Slovensko</address>
+        <span class="detail">IČO: 58 059 814</span>
+        <span class="detail">Živnostenský register: 470-25353</span>
+      </div>
+      <div class="contact" aria-label="Kontakt">
+        <a href="tel:+421902117171">+421 902 117 171</a>
+        <a href="mailto:info@victorion.sk">info@victorion.sk</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
